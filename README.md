@@ -1,8 +1,5 @@
 # Chapp - True End-to-End Encrypted Chat App
 
-> [!IMPORTANT]
-> This project is 100% AI generated using the [Vibe coding](https://en.wikipedia.org/wiki/Vibe_coding) approach!
-
 A **genuine end-to-end encrypted** chat application. This follows the actual Signal protocol principles.
 
 ## 🏗️ **Architecture**
