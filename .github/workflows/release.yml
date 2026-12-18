@@ -257,8 +257,8 @@ jobs:
 
     - name: Create and push tag
       run: |
-        # Create signed tag if GPG is available, otherwise unsigned
-        if [ -n "${{ secrets.GPG_PRIVATE_KEY }}" ]; then
+        # Create signed tag if signing key is available, otherwise unsigned
+        if [ -n "${{ secrets.SSH_SIGNING_KEY }}" ]; then
           echo "Creating signed tag..."
           git tag -s "${{ steps.new_version.outputs.new_version }}" -m "Release ${{ steps.new_version.outputs.new_version }}"
         else
